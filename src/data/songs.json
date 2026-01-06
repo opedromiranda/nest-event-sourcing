@@ -1,0 +1,52 @@
+[
+  {
+    "title": "Bohemian Rhapsody",
+    "artist": "Queen",
+    "album": "A Night at the Opera"
+  },
+  {
+    "title": "Hotel California",
+    "artist": "Eagles",
+    "album": "Hotel California"
+  },
+  {
+    "title": "Imagine",
+    "artist": "John Lennon",
+    "album": "Imagine"
+  },
+  {
+    "title": "Stairway to Heaven",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin IV"
+  },
+  {
+    "title": "Billie Jean",
+    "artist": "Michael Jackson",
+    "album": "Thriller"
+  },
+  {
+    "title": "Smells Like Teen Spirit",
+    "artist": "Nirvana",
+    "album": "Nevermind"
+  },
+  {
+    "title": "Yesterday",
+    "artist": "The Beatles",
+    "album": "Help!"
+  },
+  {
+    "title": "Sweet Child O' Mine",
+    "artist": "Guns N' Roses",
+    "album": "Appetite for Destruction"
+  },
+  {
+    "title": "Purple Haze",
+    "artist": "Jimi Hendrix",
+    "album": "Are You Experienced"
+  },
+  {
+    "title": "Like a Rolling Stone",
+    "artist": "Bob Dylan",
+    "album": "Highway 61 Revisited"
+  }
+]

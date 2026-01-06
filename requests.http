@@ -1,0 +1,29 @@
+POST http://localhost:3000/playlist
+Content-Type: application/json
+
+{
+  "name": "Playlist 1"
+}
+
+###
+
+POST http://localhost:3000/playlist/pXxHrRJftuoYH-Hp--gGB/song
+Content-Type: application/json
+
+{
+  "songId": 1
+}
+
+###
+
+DELETE http://localhost:3000/playlist/pXxHrRJftuoYH-Hp--gGB/song
+Content-Type: application/json
+
+{
+  "songId": 1
+}
+
+###
+
+GET http://localhost:3000/playlist/pXxHrRJftuoYH-Hp--gGB
+Content-Type: application/json
